@@ -3,9 +3,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# ==========================================
 # 1. CARGA Y PREPARACIÓN DE DATOS
-# ==========================================
 BASE_DIR = Path(__file__).resolve().parent.parent
 ruta_indicadores = BASE_DIR / "datos_originales" / "indicadores_calidad_edeeste(in).csv"
 ruta_averias = BASE_DIR / "datos_limpios" / "averias_zona_este_limpias.csv"
@@ -43,9 +41,7 @@ comparacion = pd.merge(
 ).sort_values(["anio", "mes_numero"])
 
 
-# ==========================================
 # PREGUNTA 6: Evolución del SAIFI
-# ==========================================
 fig, ax = plt.subplots(figsize=(11, 6))
 ax.plot(
     indicadores["periodo"],
@@ -67,9 +63,7 @@ plt.tight_layout()
 plt.show()
 
 
-# ==========================================
 # PREGUNTA 7: Meses con mayor SAIDI
-# ==========================================
 saidi_ordenado = indicadores.sort_values("SAIDI_horas_por_cliente", ascending=True)
 
 fig, ax = plt.subplots(figsize=(10, 6))
@@ -89,9 +83,7 @@ plt.tight_layout()
 plt.show()
 
 
-# ==========================================
 # PREGUNTA 8: Duración promedio por interrupción (CAIDI)
-# ==========================================
 caidi_promedio = indicadores["CAIDI_horas_por_interrupcion"].mean()
 
 fig, ax = plt.subplots(figsize=(11, 6))
@@ -120,9 +112,7 @@ plt.tight_layout()
 plt.show()
 
 
-# ==========================================
 # PREGUNTA 9: Disponibilidad (ASAI) vs Indisponibilidad (ASUI)
-# ==========================================
 fig, ax = plt.subplots(figsize=(11, 6))
 
 ax.bar(
@@ -157,9 +147,7 @@ plt.tight_layout()
 plt.show()
 
 
-# ==========================================
 # PREGUNTA 10: Correlación Averías vs Indicadores
-# ==========================================
 columnas_indicadores = [
     "SAIFI_interrupciones_por_cliente",
     "SAIDI_horas_por_cliente",
