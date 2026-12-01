@@ -12,7 +12,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-ruta_indicadores = BASE_DIR / "datos_originales" / "indicadores_calidad_edeeste(in) (1).csv"
+ruta_indicadores = BASE_DIR / "datos_originales" / "indicadores_calidad_edeeste(in).csv"
 
 ruta_averias = BASE_DIR / "datos_limpios" / "averias_zona_este_limpias.csv"
 
