@@ -1,4 +1,76 @@
 ﻿provincia,tipo_averia,anio,mes,cantidad_averias,mes_numero
+distrito nacional,alumbrado publico,2017,enero,0.0,1
+distrito nacional,falta de energia,2017,enero,1652.0,1
+distrito nacional,niveles de tension,2017,enero,227.0,1
+distrito nacional,otros,2017,enero,1.0,1
+distrito nacional,probable defecto o falla,2017,enero,13.0,1
+distrito nacional,riesgo de vida,2017,enero,205.0,1
+distrito nacional,alumbrado publico,2017,febrero,0.0,2
+distrito nacional,falta de energia,2017,febrero,1722.0,2
+distrito nacional,niveles de tension,2017,febrero,227.0,2
+distrito nacional,otros,2017,febrero,0.0,2
+distrito nacional,probable defecto o falla,2017,febrero,6.0,2
+distrito nacional,riesgo de vida,2017,febrero,232.0,2
+distrito nacional,alumbrado publico,2017,marzo,0.0,3
+distrito nacional,falta de energia,2017,marzo,1887.0,3
+distrito nacional,niveles de tension,2017,marzo,261.0,3
+distrito nacional,otros,2017,marzo,0.0,3
+distrito nacional,probable defecto o falla,2017,marzo,6.0,3
+distrito nacional,riesgo de vida,2017,marzo,265.0,3
+distrito nacional,alumbrado publico,2017,abril,0.0,4
+distrito nacional,falta de energia,2017,abril,1631.0,4
+distrito nacional,niveles de tension,2017,abril,222.0,4
+distrito nacional,otros,2017,abril,0.0,4
+distrito nacional,probable defecto o falla,2017,abril,11.0,4
+distrito nacional,riesgo de vida,2017,abril,281.0,4
+distrito nacional,alumbrado publico,2017,mayo,0.0,5
+distrito nacional,falta de energia,2017,mayo,2013.0,5
+distrito nacional,niveles de tension,2017,mayo,316.0,5
+distrito nacional,otros,2017,mayo,0.0,5
+distrito nacional,probable defecto o falla,2017,mayo,6.0,5
+distrito nacional,riesgo de vida,2017,mayo,237.0,5
+distrito nacional,alumbrado publico,2017,junio,0.0,6
+distrito nacional,falta de energia,2017,junio,1991.0,6
+distrito nacional,niveles de tension,2017,junio,272.0,6
+distrito nacional,otros,2017,junio,0.0,6
+distrito nacional,probable defecto o falla,2017,junio,11.0,6
+distrito nacional,riesgo de vida,2017,junio,270.0,6
+distrito nacional,alumbrado publico,2017,julio,0.0,7
+distrito nacional,falta de energia,2017,julio,1937.0,7
+distrito nacional,niveles de tension,2017,julio,291.0,7
+distrito nacional,otros,2017,julio,1.0,7
+distrito nacional,probable defecto o falla,2017,julio,20.0,7
+distrito nacional,riesgo de vida,2017,julio,277.0,7
+distrito nacional,alumbrado publico,2017,agosto,1.0,8
+distrito nacional,falta de energia,2017,agosto,2291.0,8
+distrito nacional,niveles de tension,2017,agosto,327.0,8
+distrito nacional,otros,2017,agosto,0.0,8
+distrito nacional,probable defecto o falla,2017,agosto,14.0,8
+distrito nacional,riesgo de vida,2017,agosto,331.0,8
+distrito nacional,alumbrado publico,2017,septiembre,0.0,9
+distrito nacional,falta de energia,2017,septiembre,2153.0,9
+distrito nacional,niveles de tension,2017,septiembre,291.0,9
+distrito nacional,otros,2017,septiembre,2.0,9
+distrito nacional,probable defecto o falla,2017,septiembre,59.0,9
+distrito nacional,riesgo de vida,2017,septiembre,407.0,9
+distrito nacional,alumbrado publico,2017,octubre,0.0,10
+distrito nacional,falta de energia,2017,octubre,2761.0,10
+distrito nacional,niveles de tension,2017,octubre,515.0,10
+distrito nacional,otros,2017,octubre,0.0,10
+distrito nacional,probable defecto o falla,2017,octubre,9.0,10
+distrito nacional,riesgo de vida,2017,octubre,373.0,10
+distrito nacional,alumbrado publico,2017,noviembre,0.0,11
+distrito nacional,falta de energia,2017,noviembre,2362.0,11
+distrito nacional,niveles de tension,2017,noviembre,382.0,11
+distrito nacional,otros,2017,noviembre,0.0,11
+distrito nacional,probable defecto o falla,2017,noviembre,14.0,11
+distrito nacional,riesgo de vida,2017,noviembre,292.0,11
+distrito nacional,alumbrado publico,2017,diciembre,0.0,12
+distrito nacional,falta de energia,2017,diciembre,2130.0,12
+distrito nacional,niveles de tension,2017,diciembre,358.0,12
+distrito nacional,otros,2017,diciembre,0.0,12
+distrito nacional,probable defecto o falla,2017,diciembre,7.0,12
+distrito nacional,riesgo de vida,2017,diciembre,245.0,12
 el seibo,falta de energia,2017,enero,407.0,1
 el seibo,niveles de tension,2017,enero,36.0,1
 el seibo,otros,2017,enero,0.0,1
@@ -383,6 +455,198 @@ san pedro de macoris,niveles de tension,2017,diciembre,79.0,12
 san pedro de macoris,otros,2017,diciembre,1.0,12
 san pedro de macoris,probable defecto o falla,2017,diciembre,4.0,12
 san pedro de macoris,riesgo de vida,2017,diciembre,122.0,12
+santo domingo,alumbrado publico,2017,enero,0.0,1
+santo domingo,falta de energia,2017,enero,6113.0,1
+santo domingo,falta de energia,2017,enero,1.0,1
+santo domingo,niveles de tension,2017,enero,746.0,1
+santo domingo,niveles de tension,2017,enero,0.0,1
+santo domingo,otros,2017,enero,,1
+santo domingo,probable defecto o falla,2017,enero,38.0,1
+santo domingo,riesgo de vida,2017,enero,784.0,1
+santo domingo,riesgo de vida,2017,enero,2.0,1
+santo domingo,sin identificar,2017,enero,3.0,1
+santo domingo,alumbrado publico,2017,febrero,0.0,2
+santo domingo,falta de energia,2017,febrero,6233.0,2
+santo domingo,falta de energia,2017,febrero,0.0,2
+santo domingo,niveles de tension,2017,febrero,834.0,2
+santo domingo,niveles de tension,2017,febrero,0.0,2
+santo domingo,otros,2017,febrero,3.0,2
+santo domingo,probable defecto o falla,2017,febrero,44.0,2
+santo domingo,riesgo de vida,2017,febrero,850.0,2
+santo domingo,riesgo de vida,2017,febrero,1.0,2
+santo domingo,sin identificar,2017,febrero,1.0,2
+santo domingo,alumbrado publico,2017,marzo,0.0,3
+santo domingo,falta de energia,2017,marzo,6936.0,3
+santo domingo,falta de energia,2017,marzo,0.0,3
+santo domingo,niveles de tension,2017,marzo,1082.0,3
+santo domingo,niveles de tension,2017,marzo,0.0,3
+santo domingo,otros,2017,marzo,0.0,3
+santo domingo,probable defecto o falla,2017,marzo,34.0,3
+santo domingo,riesgo de vida,2017,marzo,910.0,3
+santo domingo,riesgo de vida,2017,marzo,0.0,3
+santo domingo,sin identificar,2017,marzo,0.0,3
+santo domingo,alumbrado publico,2017,abril,0.0,4
+santo domingo,falta de energia,2017,abril,6577.0,4
+santo domingo,falta de energia,2017,abril,1.0,4
+santo domingo,niveles de tension,2017,abril,997.0,4
+santo domingo,niveles de tension,2017,abril,0.0,4
+santo domingo,otros,2017,abril,2.0,4
+santo domingo,probable defecto o falla,2017,abril,24.0,4
+santo domingo,riesgo de vida,2017,abril,926.0,4
+santo domingo,riesgo de vida,2017,abril,0.0,4
+santo domingo,sin identificar,2017,abril,1.0,4
+santo domingo,alumbrado publico,2017,mayo,0.0,5
+santo domingo,falta de energia,2017,mayo,7799.0,5
+santo domingo,falta de energia,2017,mayo,0.0,5
+santo domingo,niveles de tension,2017,mayo,1171.0,5
+santo domingo,niveles de tension,2017,mayo,0.0,5
+santo domingo,otros,2017,mayo,1.0,5
+santo domingo,probable defecto o falla,2017,mayo,35.0,5
+santo domingo,riesgo de vida,2017,mayo,1018.0,5
+santo domingo,riesgo de vida,2017,mayo,0.0,5
+santo domingo,sin identificar,2017,mayo,0.0,5
+santo domingo,alumbrado publico,2017,junio,0.0,6
+santo domingo,falta de energia,2017,junio,7271.0,6
+santo domingo,falta de energia,2017,junio,0.0,6
+santo domingo,niveles de tension,2017,junio,1186.0,6
+santo domingo,niveles de tension,2017,junio,0.0,6
+santo domingo,otros,2017,junio,1.0,6
+santo domingo,probable defecto o falla,2017,junio,41.0,6
+santo domingo,riesgo de vida,2017,junio,943.0,6
+santo domingo,riesgo de vida,2017,junio,0.0,6
+santo domingo,sin identificar,2017,junio,0.0,6
+santo domingo,alumbrado publico,2017,julio,0.0,7
+santo domingo,falta de energia,2017,julio,7954.0,7
+santo domingo,falta de energia,2017,julio,0.0,7
+santo domingo,niveles de tension,2017,julio,1340.0,7
+santo domingo,niveles de tension,2017,julio,0.0,7
+santo domingo,otros,2017,julio,0.0,7
+santo domingo,probable defecto o falla,2017,julio,34.0,7
+santo domingo,riesgo de vida,2017,julio,1179.0,7
+santo domingo,riesgo de vida,2017,julio,0.0,7
+santo domingo,sin identificar,2017,julio,0.0,7
+santo domingo,alumbrado publico,2017,agosto,0.0,8
+santo domingo,falta de energia,2017,agosto,8249.0,8
+santo domingo,falta de energia,2017,agosto,0.0,8
+santo domingo,niveles de tension,2017,agosto,1426.0,8
+santo domingo,niveles de tension,2017,agosto,0.0,8
+santo domingo,otros,2017,agosto,0.0,8
+santo domingo,probable defecto o falla,2017,agosto,40.0,8
+santo domingo,riesgo de vida,2017,agosto,1234.0,8
+santo domingo,riesgo de vida,2017,agosto,1.0,8
+santo domingo,sin identificar,2017,agosto,1.0,8
+santo domingo,alumbrado publico,2017,septiembre,0.0,9
+santo domingo,falta de energia,2017,septiembre,8291.0,9
+santo domingo,falta de energia,2017,septiembre,0.0,9
+santo domingo,niveles de tension,2017,septiembre,1381.0,9
+santo domingo,niveles de tension,2017,septiembre,0.0,9
+santo domingo,otros,2017,septiembre,1.0,9
+santo domingo,probable defecto o falla,2017,septiembre,226.0,9
+santo domingo,riesgo de vida,2017,septiembre,1519.0,9
+santo domingo,riesgo de vida,2017,septiembre,0.0,9
+santo domingo,sin identificar,2017,septiembre,0.0,9
+santo domingo,alumbrado publico,2017,octubre,0.0,10
+santo domingo,falta de energia,2017,octubre,10495.0,10
+santo domingo,falta de energia,2017,octubre,1.0,10
+santo domingo,niveles de tension,2017,octubre,1963.0,10
+santo domingo,niveles de tension,2017,octubre,0.0,10
+santo domingo,otros,2017,octubre,2.0,10
+santo domingo,probable defecto o falla,2017,octubre,28.0,10
+santo domingo,riesgo de vida,2017,octubre,1344.0,10
+santo domingo,riesgo de vida,2017,octubre,3.0,10
+santo domingo,sin identificar,2017,octubre,4.0,10
+santo domingo,alumbrado publico,2017,noviembre,0.0,11
+santo domingo,falta de energia,2017,noviembre,9706.0,11
+santo domingo,falta de energia,2017,noviembre,1.0,11
+santo domingo,niveles de tension,2017,noviembre,1733.0,11
+santo domingo,niveles de tension,2017,noviembre,,11
+santo domingo,otros,2017,noviembre,2.0,11
+santo domingo,probable defecto o falla,2017,noviembre,22.0,11
+santo domingo,riesgo de vida,2017,noviembre,1134.0,11
+santo domingo,riesgo de vida,2017,noviembre,1.0,11
+santo domingo,sin identificar,2017,noviembre,2.0,11
+santo domingo,alumbrado publico,2017,diciembre,0.0,12
+santo domingo,falta de energia,2017,diciembre,8266.0,12
+santo domingo,falta de energia,2017,diciembre,2.0,12
+santo domingo,niveles de tension,2017,diciembre,1435.0,12
+santo domingo,niveles de tension,2017,diciembre,0.0,12
+santo domingo,otros,2017,diciembre,1.0,12
+santo domingo,probable defecto o falla,2017,diciembre,16.0,12
+santo domingo,riesgo de vida,2017,diciembre,934.0,12
+santo domingo,riesgo de vida,2017,diciembre,0.0,12
+santo domingo,sin identificar,2017,diciembre,2.0,12
+distrito nacional,alumbrado publico,2018,enero,0.0,1
+distrito nacional,falta de energia,2018,enero,2295.0,1
+distrito nacional,niveles de tension,2018,enero,412.0,1
+distrito nacional,otros,2018,enero,0.0,1
+distrito nacional,probable defecto o falla,2018,enero,15.0,1
+distrito nacional,riesgo de vida,2018,enero,319.0,1
+distrito nacional,alumbrado publico,2018,febrero,0.0,2
+distrito nacional,falta de energia,2018,febrero,1977.0,2
+distrito nacional,niveles de tension,2018,febrero,278.0,2
+distrito nacional,otros,2018,febrero,1.0,2
+distrito nacional,probable defecto o falla,2018,febrero,9.0,2
+distrito nacional,riesgo de vida,2018,febrero,225.0,2
+distrito nacional,alumbrado publico,2018,marzo,0.0,3
+distrito nacional,falta de energia,2018,marzo,2167.0,3
+distrito nacional,niveles de tension,2018,marzo,372.0,3
+distrito nacional,otros,2018,marzo,1.0,3
+distrito nacional,probable defecto o falla,2018,marzo,9.0,3
+distrito nacional,riesgo de vida,2018,marzo,245.0,3
+distrito nacional,alumbrado publico,2018,abril,0.0,4
+distrito nacional,falta de energia,2018,abril,2177.0,4
+distrito nacional,niveles de tension,2018,abril,322.0,4
+distrito nacional,otros,2018,abril,1.0,4
+distrito nacional,probable defecto o falla,2018,abril,5.0,4
+distrito nacional,riesgo de vida,2018,abril,263.0,4
+distrito nacional,alumbrado publico,2018,mayo,0.0,5
+distrito nacional,falta de energia,2018,mayo,2294.0,5
+distrito nacional,niveles de tension,2018,mayo,426.0,5
+distrito nacional,otros,2018,mayo,0.0,5
+distrito nacional,probable defecto o falla,2018,mayo,5.0,5
+distrito nacional,riesgo de vida,2018,mayo,317.0,5
+distrito nacional,alumbrado publico,2018,junio,1.0,6
+distrito nacional,falta de energia,2018,junio,2046.0,6
+distrito nacional,niveles de tension,2018,junio,363.0,6
+distrito nacional,otros,2018,junio,,6
+distrito nacional,probable defecto o falla,2018,junio,4.0,6
+distrito nacional,riesgo de vida,2018,junio,252.0,6
+distrito nacional,alumbrado publico,2018,julio,0.0,7
+distrito nacional,falta de energia,2018,julio,2622.0,7
+distrito nacional,niveles de tension,2018,julio,447.0,7
+distrito nacional,otros,2018,julio,0.0,7
+distrito nacional,probable defecto o falla,2018,julio,14.0,7
+distrito nacional,riesgo de vida,2018,julio,345.0,7
+distrito nacional,alumbrado publico,2018,agosto,0.0,8
+distrito nacional,falta de energia,2018,agosto,2324.0,8
+distrito nacional,niveles de tension,2018,agosto,462.0,8
+distrito nacional,otros,2018,agosto,0.0,8
+distrito nacional,probable defecto o falla,2018,agosto,9.0,8
+distrito nacional,riesgo de vida,2018,agosto,327.0,8
+distrito nacional,alumbrado publico,2018,septiembre,0.0,9
+distrito nacional,falta de energia,2018,septiembre,2003.0,9
+distrito nacional,niveles de tension,2018,septiembre,402.0,9
+distrito nacional,otros,2018,septiembre,0.0,9
+distrito nacional,probable defecto o falla,2018,septiembre,7.0,9
+distrito nacional,riesgo de vida,2018,septiembre,305.0,9
+distrito nacional,alumbrado publico,2018,octubre,1.0,10
+distrito nacional,falta de energia,2018,octubre,2070.0,10
+distrito nacional,niveles de tension,2018,octubre,366.0,10
+distrito nacional,otros,2018,octubre,0.0,10
+distrito nacional,probable defecto o falla,2018,octubre,5.0,10
+distrito nacional,riesgo de vida,2018,octubre,287.0,10
+distrito nacional,alumbrado publico,2018,noviembre,0.0,11
+distrito nacional,falta de energia,2018,noviembre,2264.0,11
+distrito nacional,niveles de tension,2018,noviembre,329.0,11
+distrito nacional,otros,2018,noviembre,0.0,11
+distrito nacional,probable defecto o falla,2018,noviembre,4.0,11
+distrito nacional,riesgo de vida,2018,noviembre,306.0,11
+distrito nacional,alumbrado publico,2018,diciembre,1.0,12
+distrito nacional,falta de energia,2018,diciembre,1879.0,12
+distrito nacional,niveles de tension,2018,diciembre,309.0,12
+distrito nacional,otros,2018,diciembre,0.0,12
+distrito nacional,probable defecto o falla,2018,diciembre,8.0,12
+distrito nacional,riesgo de vida,2018,diciembre,267.0,12
 el seibo,falta de energia,2018,enero,396.0,1
 el seibo,niveles de tension,2018,enero,33.0,1
 el seibo,otros,2018,enero,0.0,1
@@ -767,6 +1031,198 @@ san pedro de macoris,niveles de tension,2018,diciembre,85.0,12
 san pedro de macoris,otros,2018,diciembre,0.0,12
 san pedro de macoris,probable defecto o falla,2018,diciembre,1.0,12
 san pedro de macoris,riesgo de vida,2018,diciembre,179.0,12
+santo domingo,alumbrado publico,2018,enero,0.0,1
+santo domingo,falta de energia,2018,enero,9152.0,1
+santo domingo,falta de energia,2018,enero,0.0,1
+santo domingo,niveles de tension,2018,enero,1705.0,1
+santo domingo,niveles de tension,2018,enero,0.0,1
+santo domingo,otros,2018,enero,0.0,1
+santo domingo,probable defecto o falla,2018,enero,20.0,1
+santo domingo,riesgo de vida,2018,enero,1011.0,1
+santo domingo,riesgo de vida,2018,enero,0.0,1
+santo domingo,sin identificar,2018,enero,0.0,1
+santo domingo,alumbrado publico,2018,febrero,0.0,2
+santo domingo,falta de energia,2018,febrero,7309.0,2
+santo domingo,falta de energia,2018,febrero,1.0,2
+santo domingo,niveles de tension,2018,febrero,1427.0,2
+santo domingo,niveles de tension,2018,febrero,0.0,2
+santo domingo,otros,2018,febrero,1.0,2
+santo domingo,probable defecto o falla,2018,febrero,18.0,2
+santo domingo,riesgo de vida,2018,febrero,765.0,2
+santo domingo,riesgo de vida,2018,febrero,0.0,2
+santo domingo,sin identificar,2018,febrero,1.0,2
+santo domingo,alumbrado publico,2018,marzo,1.0,3
+santo domingo,falta de energia,2018,marzo,8277.0,3
+santo domingo,falta de energia,2018,marzo,0.0,3
+santo domingo,niveles de tension,2018,marzo,1542.0,3
+santo domingo,niveles de tension,2018,marzo,0.0,3
+santo domingo,otros,2018,marzo,2.0,3
+santo domingo,probable defecto o falla,2018,marzo,19.0,3
+santo domingo,riesgo de vida,2018,marzo,909.0,3
+santo domingo,riesgo de vida,2018,marzo,0.0,3
+santo domingo,sin identificar,2018,marzo,0.0,3
+santo domingo,alumbrado publico,2018,abril,0.0,4
+santo domingo,falta de energia,2018,abril,8486.0,4
+santo domingo,falta de energia,2018,abril,0.0,4
+santo domingo,niveles de tension,2018,abril,1681.0,4
+santo domingo,niveles de tension,2018,abril,0.0,4
+santo domingo,otros,2018,abril,2.0,4
+santo domingo,probable defecto o falla,2018,abril,20.0,4
+santo domingo,riesgo de vida,2018,abril,1028.0,4
+santo domingo,riesgo de vida,2018,abril,1.0,4
+santo domingo,sin identificar,2018,abril,1.0,4
+santo domingo,alumbrado publico,2018,mayo,0.0,5
+santo domingo,falta de energia,2018,mayo,8995.0,5
+santo domingo,falta de energia,2018,mayo,0.0,5
+santo domingo,niveles de tension,2018,mayo,1965.0,5
+santo domingo,niveles de tension,2018,mayo,1.0,5
+santo domingo,otros,2018,mayo,1.0,5
+santo domingo,probable defecto o falla,2018,mayo,37.0,5
+santo domingo,riesgo de vida,2018,mayo,1097.0,5
+santo domingo,riesgo de vida,2018,mayo,0.0,5
+santo domingo,sin identificar,2018,mayo,1.0,5
+santo domingo,alumbrado publico,2018,junio,0.0,6
+santo domingo,falta de energia,2018,junio,7679.0,6
+santo domingo,falta de energia,2018,junio,0.0,6
+santo domingo,niveles de tension,2018,junio,1630.0,6
+santo domingo,niveles de tension,2018,junio,0.0,6
+santo domingo,otros,2018,junio,1.0,6
+santo domingo,probable defecto o falla,2018,junio,38.0,6
+santo domingo,riesgo de vida,2018,junio,910.0,6
+santo domingo,riesgo de vida,2018,junio,0.0,6
+santo domingo,sin identificar,2018,junio,0.0,6
+santo domingo,alumbrado publico,2018,julio,0.0,7
+santo domingo,falta de energia,2018,julio,10305.0,7
+santo domingo,falta de energia,2018,julio,0.0,7
+santo domingo,niveles de tension,2018,julio,2060.0,7
+santo domingo,niveles de tension,2018,julio,0.0,7
+santo domingo,otros,2018,julio,1.0,7
+santo domingo,probable defecto o falla,2018,julio,57.0,7
+santo domingo,riesgo de vida,2018,julio,1218.0,7
+santo domingo,riesgo de vida,2018,julio,0.0,7
+santo domingo,sin identificar,2018,julio,0.0,7
+santo domingo,alumbrado publico,2018,agosto,0.0,8
+santo domingo,falta de energia,2018,agosto,9849.0,8
+santo domingo,falta de energia,2018,agosto,0.0,8
+santo domingo,niveles de tension,2018,agosto,2036.0,8
+santo domingo,niveles de tension,2018,agosto,0.0,8
+santo domingo,otros,2018,agosto,2.0,8
+santo domingo,probable defecto o falla,2018,agosto,39.0,8
+santo domingo,riesgo de vida,2018,agosto,1176.0,8
+santo domingo,riesgo de vida,2018,agosto,0.0,8
+santo domingo,sin identificar,2018,agosto,0.0,8
+santo domingo,alumbrado publico,2018,septiembre,0.0,9
+santo domingo,falta de energia,2018,septiembre,9658.0,9
+santo domingo,falta de energia,2018,septiembre,1.0,9
+santo domingo,niveles de tension,2018,septiembre,2044.0,9
+santo domingo,niveles de tension,2018,septiembre,2.0,9
+santo domingo,otros,2018,septiembre,0.0,9
+santo domingo,probable defecto o falla,2018,septiembre,34.0,9
+santo domingo,riesgo de vida,2018,septiembre,1205.0,9
+santo domingo,riesgo de vida,2018,septiembre,0.0,9
+santo domingo,sin identificar,2018,septiembre,3.0,9
+santo domingo,alumbrado publico,2018,octubre,0.0,10
+santo domingo,falta de energia,2018,octubre,9720.0,10
+santo domingo,falta de energia,2018,octubre,0.0,10
+santo domingo,niveles de tension,2018,octubre,1717.0,10
+santo domingo,niveles de tension,2018,octubre,0.0,10
+santo domingo,otros,2018,octubre,1.0,10
+santo domingo,probable defecto o falla,2018,octubre,25.0,10
+santo domingo,riesgo de vida,2018,octubre,1129.0,10
+santo domingo,riesgo de vida,2018,octubre,0.0,10
+santo domingo,sin identificar,2018,octubre,0.0,10
+santo domingo,alumbrado publico,2018,noviembre,0.0,11
+santo domingo,falta de energia,2018,noviembre,9009.0,11
+santo domingo,falta de energia,2018,noviembre,1.0,11
+santo domingo,niveles de tension,2018,noviembre,1636.0,11
+santo domingo,niveles de tension,2018,noviembre,0.0,11
+santo domingo,otros,2018,noviembre,1.0,11
+santo domingo,probable defecto o falla,2018,noviembre,24.0,11
+santo domingo,riesgo de vida,2018,noviembre,1159.0,11
+santo domingo,riesgo de vida,2018,noviembre,0.0,11
+santo domingo,sin identificar,2018,noviembre,0.0,11
+santo domingo,alumbrado publico,2018,diciembre,0.0,12
+santo domingo,falta de energia,2018,diciembre,8655.0,12
+santo domingo,falta de energia,2018,diciembre,0.0,12
+santo domingo,niveles de tension,2018,diciembre,1667.0,12
+santo domingo,niveles de tension,2018,diciembre,0.0,12
+santo domingo,otros,2018,diciembre,1.0,12
+santo domingo,probable defecto o falla,2018,diciembre,31.0,12
+santo domingo,riesgo de vida,2018,diciembre,1165.0,12
+santo domingo,riesgo de vida,2018,diciembre,0.0,12
+santo domingo,sin identificar,2018,diciembre,2.0,12
+distrito nacional,alumbrado publico,2019,enero,0.0,1
+distrito nacional,falta de energia,2019,enero,2212.0,1
+distrito nacional,niveles de tension,2019,enero,385.0,1
+distrito nacional,otros,2019,enero,0.0,1
+distrito nacional,probable defecto o falla,2019,enero,4.0,1
+distrito nacional,riesgo de vida,2019,enero,268.0,1
+distrito nacional,alumbrado publico,2019,febrero,0.0,2
+distrito nacional,falta de energia,2019,febrero,1682.0,2
+distrito nacional,niveles de tension,2019,febrero,281.0,2
+distrito nacional,otros,2019,febrero,0.0,2
+distrito nacional,probable defecto o falla,2019,febrero,2.0,2
+distrito nacional,riesgo de vida,2019,febrero,197.0,2
+distrito nacional,alumbrado publico,2019,marzo,0.0,3
+distrito nacional,falta de energia,2019,marzo,1802.0,3
+distrito nacional,niveles de tension,2019,marzo,325.0,3
+distrito nacional,otros,2019,marzo,0.0,3
+distrito nacional,probable defecto o falla,2019,marzo,6.0,3
+distrito nacional,riesgo de vida,2019,marzo,202.0,3
+distrito nacional,alumbrado publico,2019,abril,0.0,4
+distrito nacional,falta de energia,2019,abril,1700.0,4
+distrito nacional,niveles de tension,2019,abril,334.0,4
+distrito nacional,otros,2019,abril,0.0,4
+distrito nacional,probable defecto o falla,2019,abril,5.0,4
+distrito nacional,riesgo de vida,2019,abril,207.0,4
+distrito nacional,alumbrado publico,2019,mayo,0.0,5
+distrito nacional,falta de energia,2019,mayo,2186.0,5
+distrito nacional,niveles de tension,2019,mayo,388.0,5
+distrito nacional,otros,2019,mayo,0.0,5
+distrito nacional,probable defecto o falla,2019,mayo,8.0,5
+distrito nacional,riesgo de vida,2019,mayo,301.0,5
+distrito nacional,alumbrado publico,2019,junio,0.0,6
+distrito nacional,falta de energia,2019,junio,2224.0,6
+distrito nacional,niveles de tension,2019,junio,436.0,6
+distrito nacional,otros,2019,junio,0.0,6
+distrito nacional,probable defecto o falla,2019,junio,16.0,6
+distrito nacional,riesgo de vida,2019,junio,304.0,6
+distrito nacional,alumbrado publico,2019,julio,0.0,7
+distrito nacional,falta de energia,2019,julio,2294.0,7
+distrito nacional,niveles de tension,2019,julio,418.0,7
+distrito nacional,otros,2019,julio,0.0,7
+distrito nacional,probable defecto o falla,2019,julio,11.0,7
+distrito nacional,riesgo de vida,2019,julio,290.0,7
+distrito nacional,alumbrado publico,2019,agosto,0.0,8
+distrito nacional,falta de energia,2019,agosto,2324.0,8
+distrito nacional,niveles de tension,2019,agosto,477.0,8
+distrito nacional,otros,2019,agosto,0.0,8
+distrito nacional,probable defecto o falla,2019,agosto,10.0,8
+distrito nacional,riesgo de vida,2019,agosto,278.0,8
+distrito nacional,alumbrado publico,2019,septiembre,0.0,9
+distrito nacional,falta de energia,2019,septiembre,2540.0,9
+distrito nacional,niveles de tension,2019,septiembre,497.0,9
+distrito nacional,otros,2019,septiembre,0.0,9
+distrito nacional,probable defecto o falla,2019,septiembre,12.0,9
+distrito nacional,riesgo de vida,2019,septiembre,364.0,9
+distrito nacional,alumbrado publico,2019,octubre,0.0,10
+distrito nacional,falta de energia,2019,octubre,1972.0,10
+distrito nacional,niveles de tension,2019,octubre,362.0,10
+distrito nacional,otros,2019,octubre,0.0,10
+distrito nacional,probable defecto o falla,2019,octubre,10.0,10
+distrito nacional,riesgo de vida,2019,octubre,252.0,10
+distrito nacional,alumbrado publico,2019,noviembre,0.0,11
+distrito nacional,falta de energia,2019,noviembre,1800.0,11
+distrito nacional,niveles de tension,2019,noviembre,313.0,11
+distrito nacional,otros,2019,noviembre,0.0,11
+distrito nacional,probable defecto o falla,2019,noviembre,5.0,11
+distrito nacional,riesgo de vida,2019,noviembre,254.0,11
+distrito nacional,alumbrado publico,2019,diciembre,0.0,12
+distrito nacional,falta de energia,2019,diciembre,1700.0,12
+distrito nacional,niveles de tension,2019,diciembre,334.0,12
+distrito nacional,otros,2019,diciembre,0.0,12
+distrito nacional,probable defecto o falla,2019,diciembre,5.0,12
+distrito nacional,riesgo de vida,2019,diciembre,207.0,12
 el seibo,falta de energia,2019,enero,408.0,1
 el seibo,niveles de tension,2019,enero,54.0,1
 el seibo,otros,2019,enero,0.0,1
@@ -1151,6 +1607,198 @@ san pedro de macoris,niveles de tension,2019,diciembre,83.0,12
 san pedro de macoris,otros,2019,diciembre,0.0,12
 san pedro de macoris,probable defecto o falla,2019,diciembre,5.0,12
 san pedro de macoris,riesgo de vida,2019,diciembre,97.0,12
+santo domingo,alumbrado publico,2019,enero,1.0,1
+santo domingo,falta de energia,2019,enero,10656.0,1
+santo domingo,falta de energia,2019,enero,0.0,1
+santo domingo,niveles de tension,2019,enero,2045.0,1
+santo domingo,niveles de tension,2019,enero,0.0,1
+santo domingo,otros,2019,enero,1.0,1
+santo domingo,probable defecto o falla,2019,enero,30.0,1
+santo domingo,riesgo de vida,2019,enero,1184.0,1
+santo domingo,riesgo de vida,2019,enero,0.0,1
+santo domingo,sin identificar,2019,enero,0.0,1
+santo domingo,alumbrado publico,2019,febrero,,2
+santo domingo,falta de energia,2019,febrero,7660.0,2
+santo domingo,falta de energia,2019,febrero,0.0,2
+santo domingo,niveles de tension,2019,febrero,1495.0,2
+santo domingo,niveles de tension,2019,febrero,0.0,2
+santo domingo,otros,2019,febrero,,2
+santo domingo,probable defecto o falla,2019,febrero,32.0,2
+santo domingo,riesgo de vida,2019,febrero,824.0,2
+santo domingo,riesgo de vida,2019,febrero,0.0,2
+santo domingo,sin identificar,2019,febrero,0.0,2
+santo domingo,alumbrado publico,2019,marzo,,3
+santo domingo,falta de energia,2019,marzo,8331.0,3
+santo domingo,falta de energia,2019,marzo,0.0,3
+santo domingo,niveles de tension,2019,marzo,1395.0,3
+santo domingo,niveles de tension,2019,marzo,0.0,3
+santo domingo,otros,2019,marzo,1.0,3
+santo domingo,probable defecto o falla,2019,marzo,26.0,3
+santo domingo,riesgo de vida,2019,marzo,935.0,3
+santo domingo,riesgo de vida,2019,marzo,0.0,3
+santo domingo,sin identificar,2019,marzo,0.0,3
+santo domingo,alumbrado publico,2019,abril,,4
+santo domingo,falta de energia,2019,abril,8933.0,4
+santo domingo,falta de energia,2019,abril,2.0,4
+santo domingo,niveles de tension,2019,abril,1717.0,4
+santo domingo,niveles de tension,2019,abril,0.0,4
+santo domingo,otros,2019,abril,0.0,4
+santo domingo,probable defecto o falla,2019,abril,21.0,4
+santo domingo,riesgo de vida,2019,abril,951.0,4
+santo domingo,riesgo de vida,2019,abril,0.0,4
+santo domingo,sin identificar,2019,abril,0.0,4
+santo domingo,alumbrado publico,2019,mayo,0.0,5
+santo domingo,falta de energia,2019,mayo,10148.0,5
+santo domingo,falta de energia,2019,mayo,0.0,5
+santo domingo,niveles de tension,2019,mayo,1926.0,5
+santo domingo,niveles de tension,2019,mayo,0.0,5
+santo domingo,otros,2019,mayo,1.0,5
+santo domingo,probable defecto o falla,2019,mayo,32.0,5
+santo domingo,riesgo de vida,2019,mayo,1174.0,5
+santo domingo,riesgo de vida,2019,mayo,0.0,5
+santo domingo,sin identificar,2019,mayo,0.0,5
+santo domingo,alumbrado publico,2019,junio,0.0,6
+santo domingo,falta de energia,2019,junio,10872.0,6
+santo domingo,falta de energia,2019,junio,0.0,6
+santo domingo,niveles de tension,2019,junio,2160.0,6
+santo domingo,niveles de tension,2019,junio,0.0,6
+santo domingo,otros,2019,junio,0.0,6
+santo domingo,probable defecto o falla,2019,junio,36.0,6
+santo domingo,riesgo de vida,2019,junio,1232.0,6
+santo domingo,riesgo de vida,2019,junio,0.0,6
+santo domingo,sin identificar,2019,junio,0.0,6
+santo domingo,alumbrado publico,2019,julio,0.0,7
+santo domingo,falta de energia,2019,julio,11829.0,7
+santo domingo,falta de energia,2019,julio,0.0,7
+santo domingo,niveles de tension,2019,julio,2387.0,7
+santo domingo,niveles de tension,2019,julio,0.0,7
+santo domingo,otros,2019,julio,0.0,7
+santo domingo,probable defecto o falla,2019,julio,37.0,7
+santo domingo,riesgo de vida,2019,julio,1316.0,7
+santo domingo,riesgo de vida,2019,julio,0.0,7
+santo domingo,sin identificar,2019,julio,0.0,7
+santo domingo,alumbrado publico,2019,agosto,2.0,8
+santo domingo,falta de energia,2019,agosto,11459.0,8
+santo domingo,falta de energia,2019,agosto,0.0,8
+santo domingo,niveles de tension,2019,agosto,2396.0,8
+santo domingo,niveles de tension,2019,agosto,0.0,8
+santo domingo,otros,2019,agosto,0.0,8
+santo domingo,probable defecto o falla,2019,agosto,28.0,8
+santo domingo,riesgo de vida,2019,agosto,1227.0,8
+santo domingo,riesgo de vida,2019,agosto,0.0,8
+santo domingo,sin identificar,2019,agosto,0.0,8
+santo domingo,alumbrado publico,2019,septiembre,0.0,9
+santo domingo,falta de energia,2019,septiembre,14138.0,9
+santo domingo,falta de energia,2019,septiembre,0.0,9
+santo domingo,niveles de tension,2019,septiembre,2856.0,9
+santo domingo,niveles de tension,2019,septiembre,0.0,9
+santo domingo,otros,2019,septiembre,1.0,9
+santo domingo,probable defecto o falla,2019,septiembre,42.0,9
+santo domingo,riesgo de vida,2019,septiembre,1363.0,9
+santo domingo,riesgo de vida,2019,septiembre,0.0,9
+santo domingo,sin identificar,2019,septiembre,0.0,9
+santo domingo,alumbrado publico,2019,octubre,1.0,10
+santo domingo,falta de energia,2019,octubre,10560.0,10
+santo domingo,falta de energia,2019,octubre,1.0,10
+santo domingo,niveles de tension,2019,octubre,2185.0,10
+santo domingo,niveles de tension,2019,octubre,0.0,10
+santo domingo,otros,2019,octubre,1.0,10
+santo domingo,probable defecto o falla,2019,octubre,27.0,10
+santo domingo,riesgo de vida,2019,octubre,878.0,10
+santo domingo,riesgo de vida,2019,octubre,1.0,10
+santo domingo,sin identificar,2019,octubre,0.0,10
+santo domingo,alumbrado publico,2019,noviembre,0.0,11
+santo domingo,falta de energia,2019,noviembre,9442.0,11
+santo domingo,falta de energia,2019,noviembre,0.0,11
+santo domingo,niveles de tension,2019,noviembre,1779.0,11
+santo domingo,niveles de tension,2019,noviembre,0.0,11
+santo domingo,otros,2019,noviembre,0.0,11
+santo domingo,probable defecto o falla,2019,noviembre,20.0,11
+santo domingo,riesgo de vida,2019,noviembre,839.0,11
+santo domingo,riesgo de vida,2019,noviembre,6.0,11
+santo domingo,sin identificar,2019,noviembre,0.0,11
+santo domingo,alumbrado publico,2019,diciembre,0.0,12
+santo domingo,falta de energia,2019,diciembre,8331.0,12
+santo domingo,falta de energia,2019,diciembre,0.0,12
+santo domingo,niveles de tension,2019,diciembre,1395.0,12
+santo domingo,niveles de tension,2019,diciembre,0.0,12
+santo domingo,otros,2019,diciembre,1.0,12
+santo domingo,probable defecto o falla,2019,diciembre,26.0,12
+santo domingo,riesgo de vida,2019,diciembre,935.0,12
+santo domingo,riesgo de vida,2019,diciembre,0.0,12
+santo domingo,sin identificar,2019,diciembre,0.0,12
+distrito nacional,alumbrado publico,2020,enero,0.0,1
+distrito nacional,falta de energia,2020,enero,2060.0,1
+distrito nacional,niveles de tension,2020,enero,473.0,1
+distrito nacional,otros,2020,enero,0.0,1
+distrito nacional,probable defecto o falla,2020,enero,11.0,1
+distrito nacional,riesgo de vida,2020,enero,239.0,1
+distrito nacional,alumbrado publico,2020,febrero,0.0,2
+distrito nacional,falta de energia,2020,febrero,1604.0,2
+distrito nacional,niveles de tension,2020,febrero,365.0,2
+distrito nacional,otros,2020,febrero,0.0,2
+distrito nacional,probable defecto o falla,2020,febrero,9.0,2
+distrito nacional,riesgo de vida,2020,febrero,168.0,2
+distrito nacional,alumbrado publico,2020,marzo,0.0,3
+distrito nacional,falta de energia,2020,marzo,1420.0,3
+distrito nacional,niveles de tension,2020,marzo,327.0,3
+distrito nacional,otros,2020,marzo,0.0,3
+distrito nacional,probable defecto o falla,2020,marzo,5.0,3
+distrito nacional,riesgo de vida,2020,marzo,131.0,3
+distrito nacional,alumbrado publico,2020,abril,0.0,4
+distrito nacional,falta de energia,2020,abril,909.0,4
+distrito nacional,niveles de tension,2020,abril,164.0,4
+distrito nacional,otros,2020,abril,4.0,4
+distrito nacional,probable defecto o falla,2020,abril,0.0,4
+distrito nacional,riesgo de vida,2020,abril,108.0,4
+distrito nacional,alumbrado publico,2020,mayo,0.0,5
+distrito nacional,falta de energia,2020,mayo,1437.0,5
+distrito nacional,niveles de tension,2020,mayo,306.0,5
+distrito nacional,otros,2020,mayo,5.0,5
+distrito nacional,probable defecto o falla,2020,mayo,0.0,5
+distrito nacional,riesgo de vida,2020,mayo,169.0,5
+distrito nacional,alumbrado publico,2020,junio,0.0,6
+distrito nacional,falta de energia,2020,junio,1543.0,6
+distrito nacional,niveles de tension,2020,junio,280.0,6
+distrito nacional,otros,2020,junio,0.0,6
+distrito nacional,probable defecto o falla,2020,junio,4.0,6
+distrito nacional,riesgo de vida,2020,junio,154.0,6
+distrito nacional,alumbrado publico,2020,julio,0.0,7
+distrito nacional,falta de energia,2020,julio,1766.0,7
+distrito nacional,niveles de tension,2020,julio,291.0,7
+distrito nacional,otros,2020,julio,0.0,7
+distrito nacional,probable defecto o falla,2020,julio,9.0,7
+distrito nacional,riesgo de vida,2020,julio,188.0,7
+distrito nacional,alumbrado publico,2020,agosto,0.0,8
+distrito nacional,falta de energia,2020,agosto,2138.0,8
+distrito nacional,niveles de tension,2020,agosto,362.0,8
+distrito nacional,otros,2020,agosto,0.0,8
+distrito nacional,probable defecto o falla,2020,agosto,9.0,8
+distrito nacional,riesgo de vida,2020,agosto,315.0,8
+distrito nacional,alumbrado publico,2020,septiembre,0.0,9
+distrito nacional,falta de energia,2020,septiembre,2287.0,9
+distrito nacional,niveles de tension,2020,septiembre,477.0,9
+distrito nacional,otros,2020,septiembre,0.0,9
+distrito nacional,probable defecto o falla,2020,septiembre,12.0,9
+distrito nacional,riesgo de vida,2020,septiembre,254.0,9
+distrito nacional,alumbrado publico,2020,octubre,0.0,10
+distrito nacional,falta de energia,2020,octubre,2316.0,10
+distrito nacional,niveles de tension,2020,octubre,541.0,10
+distrito nacional,otros,2020,octubre,0.0,10
+distrito nacional,probable defecto o falla,2020,octubre,8.0,10
+distrito nacional,riesgo de vida,2020,octubre,236.0,10
+distrito nacional,alumbrado publico,2020,noviembre,0.0,11
+distrito nacional,falta de energia,2020,noviembre,2325.0,11
+distrito nacional,niveles de tension,2020,noviembre,539.0,11
+distrito nacional,otros,2020,noviembre,0.0,11
+distrito nacional,probable defecto o falla,2020,noviembre,5.0,11
+distrito nacional,riesgo de vida,2020,noviembre,233.0,11
+distrito nacional,alumbrado publico,2020,diciembre,0.0,12
+distrito nacional,falta de energia,2020,diciembre,2109.0,12
+distrito nacional,niveles de tension,2020,diciembre,373.0,12
+distrito nacional,otros,2020,diciembre,0.0,12
+distrito nacional,probable defecto o falla,2020,diciembre,6.0,12
+distrito nacional,riesgo de vida,2020,diciembre,170.0,12
 el seibo,falta de energia,2020,enero,525.0,1
 el seibo,niveles de tension,2020,enero,43.0,1
 el seibo,otros,2020,enero,0.0,1
@@ -1535,6 +2183,138 @@ san pedro de macoris,niveles de tension,2020,diciembre,129.0,12
 san pedro de macoris,otros,2020,diciembre,0.0,12
 san pedro de macoris,probable defecto o falla,2020,diciembre,2.0,12
 san pedro de macoris,riesgo de vida,2020,diciembre,110.0,12
+santo domingo,alumbrado publico,2020,enero,2.0,1
+santo domingo,falta de energia,2020,enero,10932.0,1
+santo domingo,niveles de tension,2020,enero,2314.0,1
+santo domingo,otros,2020,enero,0.0,1
+santo domingo,probable defecto o falla,2020,enero,31.0,1
+santo domingo,riesgo de vida,2020,enero,898.0,1
+santo domingo,sin identificar,2020,enero,0.0,1
+santo domingo,alumbrado publico,2020,febrero,1.0,2
+santo domingo,falta de energia,2020,febrero,8592.0,2
+santo domingo,niveles de tension,2020,febrero,1723.0,2
+santo domingo,otros,2020,febrero,,2
+santo domingo,probable defecto o falla,2020,febrero,34.0,2
+santo domingo,riesgo de vida,2020,febrero,847.0,2
+santo domingo,sin identificar,2020,febrero,1.0,2
+santo domingo,alumbrado publico,2020,marzo,1.0,3
+santo domingo,falta de energia,2020,marzo,8193.0,3
+santo domingo,niveles de tension,2020,marzo,1665.0,3
+santo domingo,otros,2020,marzo,0.0,3
+santo domingo,probable defecto o falla,2020,marzo,10.0,3
+santo domingo,riesgo de vida,2020,marzo,718.0,3
+santo domingo,sin identificar,2020,marzo,0.0,3
+santo domingo,alumbrado publico,2020,abril,1.0,4
+santo domingo,falta de energia,2020,abril,5605.0,4
+santo domingo,niveles de tension,2020,abril,1103.0,4
+santo domingo,otros,2020,abril,0.0,4
+santo domingo,probable defecto o falla,2020,abril,12.0,4
+santo domingo,riesgo de vida,2020,abril,562.0,4
+santo domingo,sin identificar,2020,abril,2.0,4
+santo domingo,alumbrado publico,2020,mayo,0.0,5
+santo domingo,falta de energia,2020,mayo,7698.0,5
+santo domingo,niveles de tension,2020,mayo,1648.0,5
+santo domingo,otros,2020,mayo,2.0,5
+santo domingo,probable defecto o falla,2020,mayo,14.0,5
+santo domingo,riesgo de vida,2020,mayo,765.0,5
+santo domingo,sin identificar,2020,mayo,1.0,5
+santo domingo,alumbrado publico,2020,junio,0.0,6
+santo domingo,falta de energia,2020,junio,8476.0,6
+santo domingo,niveles de tension,2020,junio,1808.0,6
+santo domingo,otros,2020,junio,0.0,6
+santo domingo,probable defecto o falla,2020,junio,21.0,6
+santo domingo,riesgo de vida,2020,junio,907.0,6
+santo domingo,sin identificar,2020,junio,0.0,6
+santo domingo,alumbrado publico,2020,julio,0.0,7
+santo domingo,falta de energia,2020,julio,8998.0,7
+santo domingo,niveles de tension,2020,julio,1953.0,7
+santo domingo,otros,2020,julio,1.0,7
+santo domingo,probable defecto o falla,2020,julio,26.0,7
+santo domingo,riesgo de vida,2020,julio,962.0,7
+santo domingo,sin identificar,2020,julio,0.0,7
+santo domingo,alumbrado publico,2020,agosto,0.0,8
+santo domingo,falta de energia,2020,agosto,11291.0,8
+santo domingo,niveles de tension,2020,agosto,2348.0,8
+santo domingo,otros,2020,agosto,2.0,8
+santo domingo,probable defecto o falla,2020,agosto,62.0,8
+santo domingo,riesgo de vida,2020,agosto,1436.0,8
+santo domingo,sin identificar,2020,agosto,0.0,8
+santo domingo,alumbrado publico,2020,septiembre,0.0,9
+santo domingo,falta de energia,2020,septiembre,11239.0,9
+santo domingo,niveles de tension,2020,septiembre,2376.0,9
+santo domingo,otros,2020,septiembre,0.0,9
+santo domingo,probable defecto o falla,2020,septiembre,20.0,9
+santo domingo,riesgo de vida,2020,septiembre,1195.0,9
+santo domingo,sin identificar,2020,septiembre,0.0,9
+santo domingo,alumbrado publico,2020,octubre,0.0,10
+santo domingo,falta de energia,2020,octubre,12447.0,10
+santo domingo,niveles de tension,2020,octubre,2760.0,10
+santo domingo,otros,2020,octubre,0.0,10
+santo domingo,probable defecto o falla,2020,octubre,36.0,10
+santo domingo,riesgo de vida,2020,octubre,1120.0,10
+santo domingo,sin identificar,2020,octubre,0.0,10
+santo domingo,alumbrado publico,2020,noviembre,0.0,11
+santo domingo,falta de energia,2020,noviembre,12158.0,11
+santo domingo,niveles de tension,2020,noviembre,2778.0,11
+santo domingo,otros,2020,noviembre,0.0,11
+santo domingo,probable defecto o falla,2020,noviembre,22.0,11
+santo domingo,riesgo de vida,2020,noviembre,1066.0,11
+santo domingo,sin identificar,2020,noviembre,1.0,11
+santo domingo,alumbrado publico,2020,diciembre,0.0,12
+santo domingo,falta de energia,2020,diciembre,10079.0,12
+santo domingo,niveles de tension,2020,diciembre,2132.0,12
+santo domingo,otros,2020,diciembre,0.0,12
+santo domingo,probable defecto o falla,2020,diciembre,14.0,12
+santo domingo,riesgo de vida,2020,diciembre,780.0,12
+santo domingo,sin identificar,2020,diciembre,0.0,12
+distrito nacional,falta de energia,2021,enero,1517.0,1
+distrito nacional,niveles de tension,2021,enero,290.0,1
+distrito nacional,probable defecto o falla,2021,enero,7.0,1
+distrito nacional,riesgo de vida,2021,enero,151.0,1
+distrito nacional,falta de energia,2021,febrero,1876.0,2
+distrito nacional,niveles de tension,2021,febrero,310.0,2
+distrito nacional,probable defecto o falla,2021,febrero,3.0,2
+distrito nacional,riesgo de vida,2021,febrero,79.0,2
+distrito nacional,falta de energia,2021,marzo,2327.0,3
+distrito nacional,niveles de tension,2021,marzo,397.0,3
+distrito nacional,probable defecto o falla,2021,marzo,13.0,3
+distrito nacional,riesgo de vida,2021,marzo,209.0,3
+distrito nacional,falta de energia,2021,abril,2146.0,4
+distrito nacional,niveles de tension,2021,abril,384.0,4
+distrito nacional,probable defecto o falla,2021,abril,7.0,4
+distrito nacional,riesgo de vida,2021,abril,175.0,4
+distrito nacional,falta de energia,2021,mayo,2368.0,5
+distrito nacional,niveles de tension,2021,mayo,453.0,5
+distrito nacional,probable defecto o falla,2021,mayo,5.0,5
+distrito nacional,riesgo de vida,2021,mayo,202.0,5
+distrito nacional,falta de energia,2021,junio,2521.0,6
+distrito nacional,niveles de tension,2021,junio,471.0,6
+distrito nacional,probable defecto o falla,2021,junio,5.0,6
+distrito nacional,riesgo de vida,2021,junio,199.0,6
+distrito nacional,falta de energia,2021,julio,2572.0,7
+distrito nacional,niveles de tension,2021,julio,465.0,7
+distrito nacional,probable defecto o falla,2021,julio,9.0,7
+distrito nacional,riesgo de vida,2021,julio,254.0,7
+distrito nacional,falta de energia,2021,agosto,2731.0,8
+distrito nacional,niveles de tension,2021,agosto,499.0,8
+distrito nacional,probable defecto o falla,2021,agosto,16.0,8
+distrito nacional,riesgo de vida,2021,agosto,337.0,8
+distrito nacional,falta de energia,2021,septiembre,2940.0,9
+distrito nacional,niveles de tension,2021,septiembre,591.0,9
+distrito nacional,probable defecto o falla,2021,septiembre,13.0,9
+distrito nacional,riesgo de vida,2021,septiembre,264.0,9
+distrito nacional,falta de energia,2021,octubre,2331.0,10
+distrito nacional,niveles de tension,2021,octubre,503.0,10
+distrito nacional,probable defecto o falla,2021,octubre,9.0,10
+distrito nacional,riesgo de vida,2021,octubre,247.0,10
+distrito nacional,falta de energia,2021,noviembre,1969.0,11
+distrito nacional,niveles de tension,2021,noviembre,481.0,11
+distrito nacional,probable defecto o falla,2021,noviembre,10.0,11
+distrito nacional,riesgo de vida,2021,noviembre,195.0,11
+distrito nacional,falta de energia,2021,diciembre,1898.0,12
+distrito nacional,niveles de tension,2021,diciembre,403.0,12
+distrito nacional,probable defecto o falla,2021,diciembre,9.0,12
+distrito nacional,riesgo de vida,2021,diciembre,175.0,12
 el seibo,falta de energia,2021,enero,301.0,1
 el seibo,niveles de tension,2021,enero,39.0,1
 el seibo,riesgo de vida,2021,enero,31.0,1
@@ -1811,6 +2591,102 @@ san pedro de macoris,falta de energia,2021,diciembre,868.0,12
 san pedro de macoris,niveles de tension,2021,diciembre,125.0,12
 san pedro de macoris,probable defecto o falla,2021,diciembre,2.0,12
 san pedro de macoris,riesgo de vida,2021,diciembre,145.0,12
+santo domingo,falta de energia,2021,enero,7840.0,1
+santo domingo,niveles de tension,2021,enero,1700.0,1
+santo domingo,probable defecto o falla,2021,enero,11.0,1
+santo domingo,riesgo de vida,2021,enero,685.0,1
+santo domingo,falta de energia,2021,febrero,8893.0,2
+santo domingo,niveles de tension,2021,febrero,1954.0,2
+santo domingo,probable defecto o falla,2021,febrero,10.0,2
+santo domingo,riesgo de vida,2021,febrero,812.0,2
+santo domingo,falta de energia,2021,marzo,11530.0,3
+santo domingo,niveles de tension,2021,marzo,2525.0,3
+santo domingo,probable defecto o falla,2021,marzo,22.0,3
+santo domingo,riesgo de vida,2021,marzo,1005.0,3
+santo domingo,falta de energia,2021,abril,10554.0,4
+santo domingo,niveles de tension,2021,abril,2225.0,4
+santo domingo,probable defecto o falla,2021,abril,37.0,4
+santo domingo,riesgo de vida,2021,abril,903.0,4
+santo domingo,falta de energia,2021,mayo,11002.0,5
+santo domingo,niveles de tension,2021,mayo,2418.0,5
+santo domingo,probable defecto o falla,2021,mayo,25.0,5
+santo domingo,riesgo de vida,2021,mayo,1016.0,5
+santo domingo,falta de energia,2021,junio,12205.0,6
+santo domingo,niveles de tension,2021,junio,2668.0,6
+santo domingo,probable defecto o falla,2021,junio,26.0,6
+santo domingo,riesgo de vida,2021,junio,954.0,6
+santo domingo,falta de energia,2021,julio,12201.0,7
+santo domingo,niveles de tension,2021,julio,2739.0,7
+santo domingo,probable defecto o falla,2021,julio,34.0,7
+santo domingo,riesgo de vida,2021,julio,1188.0,7
+santo domingo,falta de energia,2021,agosto,12721.0,8
+santo domingo,niveles de tension,2021,agosto,2678.0,8
+santo domingo,probable defecto o falla,2021,agosto,61.0,8
+santo domingo,riesgo de vida,2021,agosto,1370.0,8
+santo domingo,falta de energia,2021,septiembre,12380.0,9
+santo domingo,niveles de tension,2021,septiembre,2976.0,9
+santo domingo,probable defecto o falla,2021,septiembre,9.0,9
+santo domingo,riesgo de vida,2021,septiembre,1157.0,9
+santo domingo,falta de energia,2021,octubre,11729.0,10
+santo domingo,niveles de tension,2021,octubre,2761.0,10
+santo domingo,probable defecto o falla,2021,octubre,30.0,10
+santo domingo,riesgo de vida,2021,octubre,1116.0,10
+santo domingo,falta de energia,2021,noviembre,9709.0,11
+santo domingo,niveles de tension,2021,noviembre,2210.0,11
+santo domingo,probable defecto o falla,2021,noviembre,27.0,11
+santo domingo,riesgo de vida,2021,noviembre,813.0,11
+santo domingo,falta de energia,2021,diciembre,9864.0,12
+santo domingo,niveles de tension,2021,diciembre,2119.0,12
+santo domingo,probable defecto o falla,2021,diciembre,17.0,12
+santo domingo,riesgo de vida,2021,diciembre,823.0,12
+distrito nacional,falta de energia,2022,enero,1507.0,1
+distrito nacional,niveles de tension,2022,enero,354.0,1
+distrito nacional,probable defecto o falla,2022,enero,7.0,1
+distrito nacional,riesgo de vida,2022,enero,131.0,1
+distrito nacional,falta de energia,2022,febrero,1647.0,2
+distrito nacional,niveles de tension,2022,febrero,372.0,2
+distrito nacional,probable defecto o falla,2022,febrero,4.0,2
+distrito nacional,riesgo de vida,2022,febrero,147.0,2
+distrito nacional,falta de energia,2022,marzo,2097.0,3
+distrito nacional,niveles de tension,2022,marzo,432.0,3
+distrito nacional,probable defecto o falla,2022,marzo,3.0,3
+distrito nacional,riesgo de vida,2022,marzo,199.0,3
+distrito nacional,falta de energia,2022,abril,2291.0,4
+distrito nacional,niveles de tension,2022,abril,510.0,4
+distrito nacional,probable defecto o falla,2022,abril,9.0,4
+distrito nacional,riesgo de vida,2022,abril,229.0,4
+distrito nacional,falta de energia,2022,mayo,3082.0,5
+distrito nacional,niveles de tension,2022,mayo,552.0,5
+distrito nacional,probable defecto o falla,2022,mayo,5.0,5
+distrito nacional,riesgo de vida,2022,mayo,243.0,5
+distrito nacional,falta de energia,2022,junio,2890.0,6
+distrito nacional,niveles de tension,2022,junio,563.0,6
+distrito nacional,probable defecto o falla,2022,junio,11.0,6
+distrito nacional,riesgo de vida,2022,junio,249.0,6
+distrito nacional,falta de energia,2022,julio,3761.0,7
+distrito nacional,niveles de tension,2022,julio,594.0,7
+distrito nacional,probable defecto o falla,2022,julio,10.0,7
+distrito nacional,riesgo de vida,2022,julio,283.0,7
+distrito nacional,falta de energia,2022,agosto,4039.0,8
+distrito nacional,niveles de tension,2022,agosto,555.0,8
+distrito nacional,probable defecto o falla,2022,agosto,4.0,8
+distrito nacional,riesgo de vida,2022,agosto,326.0,8
+distrito nacional,falta de energia,2022,septiembre,3259.0,9
+distrito nacional,niveles de tension,2022,septiembre,383.0,9
+distrito nacional,probable defecto o falla,2022,septiembre,16.0,9
+distrito nacional,riesgo de vida,2022,septiembre,325.0,9
+distrito nacional,falta de energia,2022,octubre,3590.0,10
+distrito nacional,niveles de tension,2022,octubre,583.0,10
+distrito nacional,probable defecto o falla,2022,octubre,5.0,10
+distrito nacional,riesgo de vida,2022,octubre,292.0,10
+distrito nacional,falta de energia,2022,noviembre,3765.0,11
+distrito nacional,niveles de tension,2022,noviembre,585.0,11
+distrito nacional,probable defecto o falla,2022,noviembre,6.0,11
+distrito nacional,riesgo de vida,2022,noviembre,323.0,11
+distrito nacional,falta de energia,2022,diciembre,3324.0,12
+distrito nacional,niveles de tension,2022,diciembre,511.0,12
+distrito nacional,probable defecto o falla,2022,diciembre,11.0,12
+distrito nacional,riesgo de vida,2022,diciembre,234.0,12
 el seibo,falta de energia,2022,enero,336.0,1
 el seibo,niveles de tension,2022,enero,33.0,1
 el seibo,probable defecto o falla,2022,enero,1.0,1
@@ -2099,6 +2975,102 @@ san pedro de macoris,falta de energia,2022,diciembre,129.0,12
 san pedro de macoris,niveles de tension,2022,diciembre,2.0,12
 san pedro de macoris,probable defecto o falla,2022,diciembre,146.0,12
 san pedro de macoris,riesgo de vida,2022,diciembre,1.0,12
+santo domingo,falta de energia,2022,enero,8344.0,1
+santo domingo,niveles de tension,2022,enero,2143.0,1
+santo domingo,probable defecto o falla,2022,enero,15.0,1
+santo domingo,riesgo de vida,2022,enero,623.0,1
+santo domingo,falta de energia,2022,febrero,9686.0,2
+santo domingo,niveles de tension,2022,febrero,2175.0,2
+santo domingo,probable defecto o falla,2022,febrero,16.0,2
+santo domingo,riesgo de vida,2022,febrero,686.0,2
+santo domingo,falta de energia,2022,marzo,11574.0,3
+santo domingo,niveles de tension,2022,marzo,2450.0,3
+santo domingo,probable defecto o falla,2022,marzo,28.0,3
+santo domingo,riesgo de vida,2022,marzo,914.0,3
+santo domingo,falta de energia,2022,abril,12672.0,4
+santo domingo,niveles de tension,2022,abril,2683.0,4
+santo domingo,probable defecto o falla,2022,abril,39.0,4
+santo domingo,riesgo de vida,2022,abril,1050.0,4
+santo domingo,falta de energia,2022,mayo,13297.0,5
+santo domingo,niveles de tension,2022,mayo,3029.0,5
+santo domingo,probable defecto o falla,2022,mayo,32.0,5
+santo domingo,riesgo de vida,2022,mayo,1170.0,5
+santo domingo,falta de energia,2022,junio,11679.0,6
+santo domingo,niveles de tension,2022,junio,2771.0,6
+santo domingo,probable defecto o falla,2022,junio,35.0,6
+santo domingo,riesgo de vida,2022,junio,1168.0,6
+santo domingo,falta de energia,2022,julio,13191.0,7
+santo domingo,niveles de tension,2022,julio,3024.0,7
+santo domingo,probable defecto o falla,2022,julio,23.0,7
+santo domingo,riesgo de vida,2022,julio,1193.0,7
+santo domingo,falta de energia,2022,agosto,13622.0,8
+santo domingo,niveles de tension,2022,agosto,2919.0,8
+santo domingo,probable defecto o falla,2022,agosto,27.0,8
+santo domingo,riesgo de vida,2022,agosto,1345.0,8
+santo domingo,falta de energia,2022,septiembre,11699.0,9
+santo domingo,niveles de tension,2022,septiembre,2091.0,9
+santo domingo,probable defecto o falla,2022,septiembre,67.0,9
+santo domingo,riesgo de vida,2022,septiembre,1406.0,9
+santo domingo,falta de energia,2022,octubre,13114.0,10
+santo domingo,niveles de tension,2022,octubre,2721.0,10
+santo domingo,probable defecto o falla,2022,octubre,22.0,10
+santo domingo,riesgo de vida,2022,octubre,1127.0,10
+santo domingo,falta de energia,2022,noviembre,12349.0,11
+santo domingo,niveles de tension,2022,noviembre,2565.0,11
+santo domingo,probable defecto o falla,2022,noviembre,26.0,11
+santo domingo,riesgo de vida,2022,noviembre,1143.0,11
+santo domingo,falta de energia,2022,diciembre,11104.0,12
+santo domingo,niveles de tension,2022,diciembre,2313.0,12
+santo domingo,probable defecto o falla,2022,diciembre,24.0,12
+santo domingo,riesgo de vida,2022,diciembre,846.0,12
+distrito nacional,falta de energia,2023,enero,2661.0,1
+distrito nacional,niveles de tension,2023,enero,336.0,1
+distrito nacional,probable defecto o falla,2023,enero,8.0,1
+distrito nacional,riesgo de vida,2023,enero,198.0,1
+distrito nacional,falta de energia,2023,febrero,2931.0,2
+distrito nacional,niveles de tension,2023,febrero,455.0,2
+distrito nacional,probable defecto o falla,2023,febrero,4.0,2
+distrito nacional,riesgo de vida,2023,febrero,172.0,2
+distrito nacional,falta de energia,2023,marzo,3245.0,3
+distrito nacional,niveles de tension,2023,marzo,481.0,3
+distrito nacional,probable defecto o falla,2023,marzo,7.0,3
+distrito nacional,riesgo de vida,2023,marzo,257.0,3
+distrito nacional,falta de energia,2023,abril,3253.0,4
+distrito nacional,niveles de tension,2023,abril,489.0,4
+distrito nacional,probable defecto o falla,2023,abril,9.0,4
+distrito nacional,riesgo de vida,2023,abril,287.0,4
+distrito nacional,falta de energia,2023,mayo,3153.0,5
+distrito nacional,niveles de tension,2023,mayo,464.0,5
+distrito nacional,probable defecto o falla,2023,mayo,7.0,5
+distrito nacional,riesgo de vida,2023,mayo,257.0,5
+distrito nacional,falta de energia,2023,junio,3177.0,6
+distrito nacional,niveles de tension,2023,junio,477.0,6
+distrito nacional,probable defecto o falla,2023,junio,7.0,6
+distrito nacional,riesgo de vida,2023,junio,236.0,6
+distrito nacional,falta de energia,2023,julio,2993.0,7
+distrito nacional,niveles de tension,2023,julio,292.0,7
+distrito nacional,probable defecto o falla,2023,julio,11.0,7
+distrito nacional,riesgo de vida,2023,julio,350.0,7
+distrito nacional,falta de energia,2023,agosto,2398.0,8
+distrito nacional,niveles de tension,2023,agosto,151.0,8
+distrito nacional,probable defecto o falla,2023,agosto,18.0,8
+distrito nacional,riesgo de vida,2023,agosto,337.0,8
+distrito nacional,falta de energia,2023,septiembre,1906.0,9
+distrito nacional,niveles de tension,2023,septiembre,107.0,9
+distrito nacional,probable defecto o falla,2023,septiembre,5.0,9
+distrito nacional,riesgo de vida,2023,septiembre,333.0,9
+distrito nacional,falta de energia,2023,octubre,2201.0,10
+distrito nacional,niveles de tension,2023,octubre,210.0,10
+distrito nacional,probable defecto o falla,2023,octubre,6.0,10
+distrito nacional,riesgo de vida,2023,octubre,351.0,10
+distrito nacional,falta de energia,2023,noviembre,2726.0,11
+distrito nacional,niveles de tension,2023,noviembre,307.0,11
+distrito nacional,probable defecto o falla,2023,noviembre,10.0,11
+distrito nacional,riesgo de vida,2023,noviembre,297.0,11
+distrito nacional,falta de energia,2023,diciembre,2610.0,12
+distrito nacional,niveles de tension,2023,diciembre,420.0,12
+distrito nacional,probable defecto o falla,2023,diciembre,8.0,12
+distrito nacional,riesgo de vida,2023,diciembre,269.0,12
 el seibo,falta de energia,2023,enero,495.0,1
 el seibo,niveles de tension,2023,enero,41.0,1
 el seibo,probable defecto o falla,2023,enero,0.0,1
@@ -2387,6 +3359,102 @@ san pedro de macoris,falta de energia,2023,diciembre,1002.0,12
 san pedro de macoris,niveles de tension,2023,diciembre,108.0,12
 san pedro de macoris,probable defecto o falla,2023,diciembre,1.0,12
 san pedro de macoris,riesgo de vida,2023,diciembre,120.0,12
+santo domingo,falta de energia,2023,enero,8645.0,1
+santo domingo,niveles de tension,2023,enero,1711.0,1
+santo domingo,probable defecto o falla,2023,enero,14.0,1
+santo domingo,riesgo de vida,2023,enero,719.0,1
+santo domingo,falta de energia,2023,febrero,9271.0,2
+santo domingo,niveles de tension,2023,febrero,1988.0,2
+santo domingo,probable defecto o falla,2023,febrero,13.0,2
+santo domingo,riesgo de vida,2023,febrero,723.0,2
+santo domingo,falta de energia,2023,marzo,9227.0,3
+santo domingo,niveles de tension,2023,marzo,1894.0,3
+santo domingo,probable defecto o falla,2023,marzo,12.0,3
+santo domingo,riesgo de vida,2023,marzo,812.0,3
+santo domingo,falta de energia,2023,abril,10064.0,4
+santo domingo,niveles de tension,2023,abril,2182.0,4
+santo domingo,probable defecto o falla,2023,abril,33.0,4
+santo domingo,riesgo de vida,2023,abril,1062.0,4
+santo domingo,falta de energia,2023,mayo,11043.0,5
+santo domingo,niveles de tension,2023,mayo,2400.0,5
+santo domingo,probable defecto o falla,2023,mayo,19.0,5
+santo domingo,riesgo de vida,2023,mayo,1187.0,5
+santo domingo,falta de energia,2023,junio,10306.0,6
+santo domingo,niveles de tension,2023,junio,2273.0,6
+santo domingo,probable defecto o falla,2023,junio,17.0,6
+santo domingo,riesgo de vida,2023,junio,997.0,6
+santo domingo,falta de energia,2023,julio,9312.0,7
+santo domingo,niveles de tension,2023,julio,1503.0,7
+santo domingo,probable defecto o falla,2023,julio,27.0,7
+santo domingo,riesgo de vida,2023,julio,1424.0,7
+santo domingo,falta de energia,2023,agosto,7683.0,8
+santo domingo,niveles de tension,2023,agosto,745.0,8
+santo domingo,probable defecto o falla,2023,agosto,40.0,8
+santo domingo,riesgo de vida,2023,agosto,1420.0,8
+santo domingo,falta de energia,2023,septiembre,7490.0,9
+santo domingo,niveles de tension,2023,septiembre,618.0,9
+santo domingo,probable defecto o falla,2023,septiembre,28.0,9
+santo domingo,riesgo de vida,2023,septiembre,1360.0,9
+santo domingo,falta de energia,2023,octubre,8990.0,10
+santo domingo,niveles de tension,2023,octubre,915.0,10
+santo domingo,probable defecto o falla,2023,octubre,32.0,10
+santo domingo,riesgo de vida,2023,octubre,1524.0,10
+santo domingo,falta de energia,2023,noviembre,8491.0,11
+santo domingo,niveles de tension,2023,noviembre,1096.0,11
+santo domingo,probable defecto o falla,2023,noviembre,32.0,11
+santo domingo,riesgo de vida,2023,noviembre,1112.0,11
+santo domingo,falta de energia,2023,diciembre,9247.0,12
+santo domingo,niveles de tension,2023,diciembre,1525.0,12
+santo domingo,probable defecto o falla,2023,diciembre,20.0,12
+santo domingo,riesgo de vida,2023,diciembre,1021.0,12
+distrito nacional,falta de energia,2024,enero,2242.0,1
+distrito nacional,niveles de tension,2024,enero,432.0,1
+distrito nacional,probable defecto o falla,2024,enero,14.0,1
+distrito nacional,riesgo de vida,2024,enero,248.0,1
+distrito nacional,falta de energia,2024,febrero,2337.0,2
+distrito nacional,niveles de tension,2024,febrero,417.0,2
+distrito nacional,probable defecto o falla,2024,febrero,5.0,2
+distrito nacional,riesgo de vida,2024,febrero,218.0,2
+distrito nacional,falta de energia,2024,marzo,2333.0,3
+distrito nacional,niveles de tension,2024,marzo,447.0,3
+distrito nacional,probable defecto o falla,2024,marzo,10.0,3
+distrito nacional,riesgo de vida,2024,marzo,203.0,3
+distrito nacional,falta de energia,2024,abril,2657.0,4
+distrito nacional,niveles de tension,2024,abril,556.0,4
+distrito nacional,probable defecto o falla,2024,abril,4.0,4
+distrito nacional,riesgo de vida,2024,abril,197.0,4
+distrito nacional,falta de energia,2024,mayo,3592.0,5
+distrito nacional,niveles de tension,2024,mayo,617.0,5
+distrito nacional,probable defecto o falla,2024,mayo,7.0,5
+distrito nacional,riesgo de vida,2024,mayo,321.0,5
+distrito nacional,falta de energia,2024,junio,3287.0,6
+distrito nacional,niveles de tension,2024,junio,594.0,6
+distrito nacional,probable defecto o falla,2024,junio,7.0,6
+distrito nacional,riesgo de vida,2024,junio,307.0,6
+distrito nacional,falta de energia,2024,julio,2782.0,7
+distrito nacional,niveles de tension,2024,julio,443.0,7
+distrito nacional,probable defecto o falla,2024,julio,16.0,7
+distrito nacional,riesgo de vida,2024,julio,282.0,7
+distrito nacional,falta de energia,2024,agosto,3057.0,8
+distrito nacional,niveles de tension,2024,agosto,496.0,8
+distrito nacional,probable defecto o falla,2024,agosto,12.0,8
+distrito nacional,riesgo de vida,2024,agosto,241.0,8
+distrito nacional,falta de energia,2024,septiembre,2856.0,9
+distrito nacional,niveles de tension,2024,septiembre,458.0,9
+distrito nacional,probable defecto o falla,2024,septiembre,9.0,9
+distrito nacional,riesgo de vida,2024,septiembre,270.0,9
+distrito nacional,falta de energia,2024,octubre,2634.0,10
+distrito nacional,niveles de tension,2024,octubre,415.0,10
+distrito nacional,probable defecto o falla,2024,octubre,3.0,10
+distrito nacional,riesgo de vida,2024,octubre,256.0,10
+distrito nacional,falta de energia,2024,noviembre,2623.0,11
+distrito nacional,niveles de tension,2024,noviembre,473.0,11
+distrito nacional,probable defecto o falla,2024,noviembre,7.0,11
+distrito nacional,riesgo de vida,2024,noviembre,275.0,11
+distrito nacional,falta de energia,2024,diciembre,2516.0,12
+distrito nacional,niveles de tension,2024,diciembre,454.0,12
+distrito nacional,probable defecto o falla,2024,diciembre,6.0,12
+distrito nacional,riesgo de vida,2024,diciembre,165.0,12
 el seibo,falta de energia,2024,enero,356.0,1
 el seibo,niveles de tension,2024,enero,41.0,1
 el seibo,probable defecto o falla,2024,enero,2.0,1
@@ -2675,6 +3743,102 @@ san pedro de macoris,falta de energia,2024,diciembre,1147.0,12
 san pedro de macoris,niveles de tension,2024,diciembre,128.0,12
 san pedro de macoris,probable defecto o falla,2024,diciembre,1.0,12
 san pedro de macoris,riesgo de vida,2024,diciembre,141.0,12
+santo domingo,falta de energia,2024,enero,9195.0,1
+santo domingo,niveles de tension,2024,enero,1955.0,1
+santo domingo,probable defecto o falla,2024,enero,21.0,1
+santo domingo,riesgo de vida,2024,enero,889.0,1
+santo domingo,falta de energia,2024,febrero,9953.0,2
+santo domingo,niveles de tension,2024,febrero,1819.0,2
+santo domingo,probable defecto o falla,2024,febrero,35.0,2
+santo domingo,riesgo de vida,2024,febrero,860.0,2
+santo domingo,falta de energia,2024,marzo,11279.0,3
+santo domingo,niveles de tension,2024,marzo,2127.0,3
+santo domingo,probable defecto o falla,2024,marzo,26.0,3
+santo domingo,riesgo de vida,2024,marzo,947.0,3
+santo domingo,falta de energia,2024,abril,11466.0,4
+santo domingo,niveles de tension,2024,abril,2405.0,4
+santo domingo,probable defecto o falla,2024,abril,25.0,4
+santo domingo,riesgo de vida,2024,abril,848.0,4
+santo domingo,falta de energia,2024,mayo,15075.0,5
+santo domingo,niveles de tension,2024,mayo,2968.0,5
+santo domingo,probable defecto o falla,2024,mayo,37.0,5
+santo domingo,riesgo de vida,2024,mayo,1339.0,5
+santo domingo,falta de energia,2024,junio,14814.0,6
+santo domingo,niveles de tension,2024,junio,2818.0,6
+santo domingo,probable defecto o falla,2024,junio,43.0,6
+santo domingo,riesgo de vida,2024,junio,1324.0,6
+santo domingo,falta de energia,2024,julio,11711.0,7
+santo domingo,niveles de tension,2024,julio,2225.0,7
+santo domingo,probable defecto o falla,2024,julio,48.0,7
+santo domingo,riesgo de vida,2024,julio,1228.0,7
+santo domingo,falta de energia,2024,agosto,14150.0,8
+santo domingo,niveles de tension,2024,agosto,2483.0,8
+santo domingo,probable defecto o falla,2024,agosto,38.0,8
+santo domingo,riesgo de vida,2024,agosto,1186.0,8
+santo domingo,falta de energia,2024,septiembre,13320.0,9
+santo domingo,niveles de tension,2024,septiembre,2247.0,9
+santo domingo,probable defecto o falla,2024,septiembre,25.0,9
+santo domingo,riesgo de vida,2024,septiembre,1098.0,9
+santo domingo,falta de energia,2024,octubre,12960.0,10
+santo domingo,niveles de tension,2024,octubre,2397.0,10
+santo domingo,probable defecto o falla,2024,octubre,29.0,10
+santo domingo,riesgo de vida,2024,octubre,1175.0,10
+santo domingo,falta de energia,2024,noviembre,11655.0,11
+santo domingo,niveles de tension,2024,noviembre,2190.0,11
+santo domingo,probable defecto o falla,2024,noviembre,31.0,11
+santo domingo,riesgo de vida,2024,noviembre,899.0,11
+santo domingo,falta de energia,2024,diciembre,11263.0,12
+santo domingo,niveles de tension,2024,diciembre,2145.0,12
+santo domingo,probable defecto o falla,2024,diciembre,26.0,12
+santo domingo,riesgo de vida,2024,diciembre,796.0,12
+distrito nacional,falta de energia,2025,enero,2199.0,1
+distrito nacional,niveles de tension,2025,enero,390.0,1
+distrito nacional,probable defecto o falla,2025,enero,2.0,1
+distrito nacional,riesgo de vida,2025,enero,196.0,1
+distrito nacional,falta de energia,2025,febrero,2393.0,2
+distrito nacional,niveles de tension,2025,febrero,464.0,2
+distrito nacional,probable defecto o falla,2025,febrero,5.0,2
+distrito nacional,riesgo de vida,2025,febrero,189.0,2
+distrito nacional,falta de energia,2025,marzo,2778.0,3
+distrito nacional,niveles de tension,2025,marzo,524.0,3
+distrito nacional,probable defecto o falla,2025,marzo,7.0,3
+distrito nacional,riesgo de vida,2025,marzo,205.0,3
+distrito nacional,falta de energia,2025,abril,2907.0,4
+distrito nacional,niveles de tension,2025,abril,516.0,4
+distrito nacional,probable defecto o falla,2025,abril,6.0,4
+distrito nacional,riesgo de vida,2025,abril,203.0,4
+distrito nacional,falta de energia,2025,mayo,3391.0,5
+distrito nacional,niveles de tension,2025,mayo,543.0,5
+distrito nacional,probable defecto o falla,2025,mayo,17.0,5
+distrito nacional,riesgo de vida,2025,mayo,262.0,5
+distrito nacional,falta de energia,2025,junio,3104.0,6
+distrito nacional,niveles de tension,2025,junio,613.0,6
+distrito nacional,probable defecto o falla,2025,junio,16.0,6
+distrito nacional,riesgo de vida,2025,junio,270.0,6
+distrito nacional,falta de energia,2025,julio,3017.0,7
+distrito nacional,niveles de tension,2025,julio,657.0,7
+distrito nacional,probable defecto o falla,2025,julio,12.0,7
+distrito nacional,riesgo de vida,2025,julio,263.0,7
+distrito nacional,falta de energia,2025,agosto,3400.0,8
+distrito nacional,niveles de tension,2025,agosto,675.0,8
+distrito nacional,probable defecto o falla,2025,agosto,9.0,8
+distrito nacional,riesgo de vida,2025,agosto,339.0,8
+distrito nacional,falta de energia,2025,septiembre,3171.0,9
+distrito nacional,niveles de tension,2025,septiembre,629.0,9
+distrito nacional,probable defecto o falla,2025,septiembre,10.0,9
+distrito nacional,riesgo de vida,2025,septiembre,357.0,9
+distrito nacional,falta de energia,2025,octubre,3869.0,10
+distrito nacional,niveles de tension,2025,octubre,836.0,10
+distrito nacional,probable defecto o falla,2025,octubre,12.0,10
+distrito nacional,riesgo de vida,2025,octubre,362.0,10
+distrito nacional,falta de energia,2025,noviembre,2969.0,11
+distrito nacional,niveles de tension,2025,noviembre,685.0,11
+distrito nacional,probable defecto o falla,2025,noviembre,5.0,11
+distrito nacional,riesgo de vida,2025,noviembre,250.0,11
+distrito nacional,falta de energia,2025,diciembre,2375.0,12
+distrito nacional,niveles de tension,2025,diciembre,577.0,12
+distrito nacional,probable defecto o falla,2025,diciembre,1.0,12
+distrito nacional,riesgo de vida,2025,diciembre,165.0,12
 el seibo,falta de energia,2025,enero,389.0,1
 el seibo,niveles de tension,2025,enero,45.0,1
 el seibo,probable defecto o falla,2025,enero,1.0,1
@@ -2963,6 +4127,102 @@ san pedro de macoris,falta de energia,2025,diciembre,1112.0,12
 san pedro de macoris,niveles de tension,2025,diciembre,192.0,12
 san pedro de macoris,probable defecto o falla,2025,diciembre,7.0,12
 san pedro de macoris,riesgo de vida,2025,diciembre,146.0,12
+santo domingo,falta de energia,2025,enero,9528.0,1
+santo domingo,niveles de tension,2025,enero,1797.0,1
+santo domingo,probable defecto o falla,2025,enero,29.0,1
+santo domingo,riesgo de vida,2025,enero,698.0,1
+santo domingo,falta de energia,2025,febrero,9994.0,2
+santo domingo,niveles de tension,2025,febrero,2059.0,2
+santo domingo,probable defecto o falla,2025,febrero,34.0,2
+santo domingo,riesgo de vida,2025,febrero,752.0,2
+santo domingo,falta de energia,2025,marzo,11672.0,3
+santo domingo,niveles de tension,2025,marzo,2239.0,3
+santo domingo,probable defecto o falla,2025,marzo,24.0,3
+santo domingo,riesgo de vida,2025,marzo,774.0,3
+santo domingo,falta de energia,2025,abril,12481.0,4
+santo domingo,niveles de tension,2025,abril,2579.0,4
+santo domingo,probable defecto o falla,2025,abril,35.0,4
+santo domingo,riesgo de vida,2025,abril,917.0,4
+santo domingo,falta de energia,2025,mayo,15309.0,5
+santo domingo,niveles de tension,2025,mayo,3019.0,5
+santo domingo,probable defecto o falla,2025,mayo,35.0,5
+santo domingo,riesgo de vida,2025,mayo,1023.0,5
+santo domingo,falta de energia,2025,junio,13670.0,6
+santo domingo,niveles de tension,2025,junio,2991.0,6
+santo domingo,probable defecto o falla,2025,junio,49.0,6
+santo domingo,riesgo de vida,2025,junio,1023.0,6
+santo domingo,falta de energia,2025,julio,14381.0,7
+santo domingo,niveles de tension,2025,julio,3660.0,7
+santo domingo,probable defecto o falla,2025,julio,38.0,7
+santo domingo,riesgo de vida,2025,julio,1137.0,7
+santo domingo,falta de energia,2025,agosto,16703.0,8
+santo domingo,niveles de tension,2025,agosto,3768.0,8
+santo domingo,probable defecto o falla,2025,agosto,82.0,8
+santo domingo,riesgo de vida,2025,agosto,1605.0,8
+santo domingo,falta de energia,2025,septiembre,14552.0,9
+santo domingo,niveles de tension,2025,septiembre,3167.0,9
+santo domingo,probable defecto o falla,2025,septiembre,40.0,9
+santo domingo,riesgo de vida,2025,septiembre,1361.0,9
+santo domingo,falta de energia,2025,octubre,16895.0,10
+santo domingo,niveles de tension,2025,octubre,3771.0,10
+santo domingo,probable defecto o falla,2025,octubre,72.0,10
+santo domingo,riesgo de vida,2025,octubre,1574.0,10
+santo domingo,falta de energia,2025,noviembre,13275.0,11
+santo domingo,niveles de tension,2025,noviembre,3163.0,11
+santo domingo,probable defecto o falla,2025,noviembre,42.0,11
+santo domingo,riesgo de vida,2025,noviembre,1159.0,11
+santo domingo,falta de energia,2025,diciembre,12036.0,12
+santo domingo,niveles de tension,2025,diciembre,2743.0,12
+santo domingo,probable defecto o falla,2025,diciembre,36.0,12
+santo domingo,riesgo de vida,2025,diciembre,862.0,12
+distrito nacional,falta de energia,2026,enero,2334.0,1
+distrito nacional,niveles de tension,2026,enero,573.0,1
+distrito nacional,probable defecto o falla,2026,enero,7.0,1
+distrito nacional,riesgo de vida,2026,enero,155.0,1
+distrito nacional,falta de energia,2026,febrero,2188.0,2
+distrito nacional,niveles de tension,2026,febrero,571.0,2
+distrito nacional,probable defecto o falla,2026,febrero,3.0,2
+distrito nacional,riesgo de vida,2026,febrero,200.0,2
+distrito nacional,falta de energia,2026,marzo,3092.0,3
+distrito nacional,niveles de tension,2026,marzo,683.0,3
+distrito nacional,probable defecto o falla,2026,marzo,4.0,3
+distrito nacional,riesgo de vida,2026,marzo,247.0,3
+distrito nacional,falta de energia,2026,abril,3050.0,4
+distrito nacional,niveles de tension,2026,abril,719.0,4
+distrito nacional,probable defecto o falla,2026,abril,9.0,4
+distrito nacional,riesgo de vida,2026,abril,291.0,4
+distrito nacional,falta de energia,2026,mayo,2904.0,5
+distrito nacional,niveles de tension,2026,mayo,618.0,5
+distrito nacional,probable defecto o falla,2026,mayo,4.0,5
+distrito nacional,riesgo de vida,2026,mayo,273.0,5
+distrito nacional,falta de energia,2026,junio,2623.0,6
+distrito nacional,niveles de tension,2026,junio,585.0,6
+distrito nacional,probable defecto o falla,2026,junio,4.0,6
+distrito nacional,riesgo de vida,2026,junio,275.0,6
+distrito nacional,falta de energia,2026,julio,2553.0,7
+distrito nacional,niveles de tension,2026,julio,580.0,7
+distrito nacional,probable defecto o falla,2026,julio,7.0,7
+distrito nacional,riesgo de vida,2026,julio,278.0,7
+distrito nacional,falta de energia,2026,agosto,1694.0,8
+distrito nacional,niveles de tension,2026,agosto,147.0,8
+distrito nacional,probable defecto o falla,2026,agosto,9.0,8
+distrito nacional,riesgo de vida,2026,agosto,358.0,8
+distrito nacional,falta de energia,2026,septiembre,1595.0,9
+distrito nacional,niveles de tension,2026,septiembre,142.0,9
+distrito nacional,probable defecto o falla,2026,septiembre,3.0,9
+distrito nacional,riesgo de vida,2026,septiembre,383.0,9
+distrito nacional,falta de energia,2026,octubre,1541.0,10
+distrito nacional,niveles de tension,2026,octubre,124.0,10
+distrito nacional,probable defecto o falla,2026,octubre,7.0,10
+distrito nacional,riesgo de vida,2026,octubre,430.0,10
+distrito nacional,falta de energia,2026,noviembre,0.0,11
+distrito nacional,niveles de tension,2026,noviembre,0.0,11
+distrito nacional,probable defecto o falla,2026,noviembre,0.0,11
+distrito nacional,riesgo de vida,2026,noviembre,0.0,11
+distrito nacional,falta de energia,2026,diciembre,0.0,12
+distrito nacional,niveles de tension,2026,diciembre,0.0,12
+distrito nacional,probable defecto o falla,2026,diciembre,0.0,12
+distrito nacional,riesgo de vida,2026,diciembre,0.0,12
 el seibo,falta de energia,2026,enero,370.0,1
 el seibo,niveles de tension,2026,enero,38.0,1
 el seibo,probable defecto o falla,2026,enero,5.0,1
@@ -3251,3 +4511,51 @@ san pedro de macoris,falta de energia,2026,diciembre,0.0,12
 san pedro de macoris,niveles de tension,2026,diciembre,0.0,12
 san pedro de macoris,probable defecto o falla,2026,diciembre,0.0,12
 san pedro de macoris,riesgo de vida,2026,diciembre,0.0,12
+santo domingo,falta de energia,2026,enero,10888.0,1
+santo domingo,niveles de tension,2026,enero,2680.0,1
+santo domingo,probable defecto o falla,2026,enero,14.0,1
+santo domingo,riesgo de vida,2026,enero,776.0,1
+santo domingo,falta de energia,2026,febrero,10539.0,2
+santo domingo,niveles de tension,2026,febrero,2472.0,2
+santo domingo,probable defecto o falla,2026,febrero,25.0,2
+santo domingo,riesgo de vida,2026,febrero,788.0,2
+santo domingo,falta de energia,2026,marzo,13655.0,3
+santo domingo,niveles de tension,2026,marzo,3146.0,3
+santo domingo,probable defecto o falla,2026,marzo,41.0,3
+santo domingo,riesgo de vida,2026,marzo,1072.0,3
+santo domingo,falta de energia,2026,abril,13411.0,4
+santo domingo,niveles de tension,2026,abril,3215.0,4
+santo domingo,probable defecto o falla,2026,abril,60.0,4
+santo domingo,riesgo de vida,2026,abril,1227.0,4
+santo domingo,falta de energia,2026,mayo,13829.0,5
+santo domingo,niveles de tension,2026,mayo,3149.0,5
+santo domingo,probable defecto o falla,2026,mayo,39.0,5
+santo domingo,riesgo de vida,2026,mayo,1479.0,5
+santo domingo,falta de energia,2026,junio,12736.0,6
+santo domingo,niveles de tension,2026,junio,2850.0,6
+santo domingo,probable defecto o falla,2026,junio,33.0,6
+santo domingo,riesgo de vida,2026,junio,1428.0,6
+santo domingo,falta de energia,2026,julio,12957.0,7
+santo domingo,niveles de tension,2026,julio,3007.0,7
+santo domingo,probable defecto o falla,2026,julio,34.0,7
+santo domingo,riesgo de vida,2026,julio,1372.0,7
+santo domingo,falta de energia,2026,agosto,8246.0,8
+santo domingo,niveles de tension,2026,agosto,898.0,8
+santo domingo,probable defecto o falla,2026,agosto,42.0,8
+santo domingo,riesgo de vida,2026,agosto,1694.0,8
+santo domingo,falta de energia,2026,septiembre,7560.0,9
+santo domingo,niveles de tension,2026,septiembre,622.0,9
+santo domingo,probable defecto o falla,2026,septiembre,35.0,9
+santo domingo,riesgo de vida,2026,septiembre,1787.0,9
+santo domingo,falta de energia,2026,octubre,7280.0,10
+santo domingo,niveles de tension,2026,octubre,612.0,10
+santo domingo,probable defecto o falla,2026,octubre,62.0,10
+santo domingo,riesgo de vida,2026,octubre,1773.0,10
+santo domingo,falta de energia,2026,noviembre,0.0,11
+santo domingo,niveles de tension,2026,noviembre,0.0,11
+santo domingo,probable defecto o falla,2026,noviembre,0.0,11
+santo domingo,riesgo de vida,2026,noviembre,0.0,11
+santo domingo,falta de energia,2026,diciembre,0.0,12
+santo domingo,niveles de tension,2026,diciembre,0.0,12
+santo domingo,probable defecto o falla,2026,diciembre,0.0,12
+santo domingo,riesgo de vida,2026,diciembre,0.0,12

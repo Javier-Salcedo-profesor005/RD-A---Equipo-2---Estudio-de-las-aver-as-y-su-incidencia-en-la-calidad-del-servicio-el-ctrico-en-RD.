@@ -8,17 +8,19 @@ Analisis de las averias electricas y su incidencia en la calidad del servicio en
 1. INFORMACION GENERAL
 Registros originales: 380
 Registros despues de la limpieza: 380
-Registros seleccionados de la zona este: 271
-Registros en el archivo final: 3252
+Registros seleccionados de la zona este: 380
+Registros en el archivo final: 4560
 
 2. PROVINCIAS ANALIZADAS
+- Distrito Nacional
 - El Seibo
 - Hato Mayor
 - La Altagracia
 - La Romana
 - Monte Plata
 - San Pedro De Macoris
-Total de provincias: 6
+- Santo Domingo
+Total de provincias: 8
 
 3. TIPOS DE AVERIAS IDENTIFICADOS
 - alumbrado publico
@@ -27,11 +29,12 @@ Total de provincias: 6
 - otros
 - probable defecto o falla
 - riesgo de vida
-Total de tipos: 6
+- sin identificar
+Total de tipos: 7
 
 4. CALIDAD DE LOS DATOS
 Registros duplicados encontrados: 0
-Valores faltantes en el archivo final: 21
+Valores faltantes en el archivo final: 29
 Valores negativos encontrados en los meses: 0
 
 5. PERIODO ANALIZADO
@@ -39,8 +42,8 @@ Anio inicial: 2017
 Anio final: 2026
 
 6. RESULTADOS GENERALES
-Total de averias registradas: 781,377
-Promedio de averias por registro: 241.84
+Total de averias registradas: 2,766,980
+Promedio de averias por registro: 610.68
 
 7. ARCHIVO GENERADO
 averias_zona_este_limpias.csv

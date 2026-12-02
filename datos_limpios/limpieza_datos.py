@@ -163,7 +163,9 @@ provincias_este = [
     "el seibo",
     "hato mayor",
     "san pedro de macoris",
-    "monte plata"
+    "monte plata",
+    "distrito nacional",
+    "santo domingo"
 ]
 
 datos_este = datos[
