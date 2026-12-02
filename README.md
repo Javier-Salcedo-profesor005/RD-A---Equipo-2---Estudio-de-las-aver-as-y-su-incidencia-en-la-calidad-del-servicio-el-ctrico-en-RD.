@@ -66,7 +66,7 @@ Analizar las averías eléctricas de la zona Este y evaluar su relación con la 
 Desde la raíz del proyecto, instale las bibliotecas necesarias:
 
 ```bash
-pip install pandas numpy matplotlib openpyxl
+pip install pandas matplotlib openpyxl
 ```
 
 ## Ejecución
