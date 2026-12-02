@@ -32,7 +32,6 @@ Analizar las averías eléctricas de la zona Este y evaluar su relación con la 
 
 - **Python**: procesamiento y análisis de datos.
 - **Pandas**: limpieza, transformación y agregación de datos.
-- **NumPy**: operaciones y cálculos utilizados en las visualizaciones.
 - **Matplotlib**: generación de gráficos.
 - **OpenPyXL**: lectura de archivos Excel.
 - **CSV y XLSX**: almacenamiento y fuente de los datos.
