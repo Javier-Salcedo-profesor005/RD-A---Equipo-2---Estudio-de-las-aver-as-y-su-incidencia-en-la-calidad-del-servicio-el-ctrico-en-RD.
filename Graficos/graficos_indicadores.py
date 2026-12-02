@@ -1,5 +1,4 @@
 from pathlib import Path
-import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
@@ -160,7 +159,7 @@ etiquetas_cortas = ["SAIFI", "SAIDI", "CAIDI", "ASAI", "ASUI"]
 corr_pearson = comparacion[["total_averias"] + columnas_indicadores].corr(method="pearson")["total_averias"].drop("total_averias")
 corr_spearman = comparacion[["total_averias"] + columnas_indicadores].corr(method="spearman")["total_averias"].drop("total_averias")
 
-x = np.arange(len(etiquetas_cortas))
+x = pd.Series(range(len(etiquetas_cortas)))
 ancho = 0.35
 
 fig, ax = plt.subplots(figsize=(10, 6))
